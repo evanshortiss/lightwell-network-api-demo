@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<orders>
+  <order id="ORD-1001"><quantity>3</quantity></order>
+  <order id="ORD-1001"><quantity>7</quantity></order>
+</orders>
